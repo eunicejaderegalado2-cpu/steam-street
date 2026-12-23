@@ -1,0 +1,16 @@
+{
+  "name": "steam-street-manager",
+  "version": "1.0.0",
+  "description": "Steam Street Order & Finance Manager",
+  "main": "main.js",
+  "author": "Steam Street",
+  "scripts": { "start": "electron .", "dist": "electron-builder --win" },
+  "build": {
+    "appId": "com.steamstreet.manager",
+    "productName": "Steam Street Manager",
+    "files": ["main.js", "preload.js", "index.html", "build/**"],
+    "win": { "target": "nsis", "icon": "build/icon.png" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true, "createStartMenuShortcut": true }
+  },
+  "devDependencies": { "electron": "^33.0.0", "electron-builder": "^25.1.8" }
+}
